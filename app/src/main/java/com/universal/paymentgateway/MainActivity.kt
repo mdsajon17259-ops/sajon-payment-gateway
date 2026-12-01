@@ -25,7 +25,7 @@ import androidx.recyclerview.widget.LinearLayoutManager
 import androidx.recyclerview.widget.RecyclerView
 import com.google.android.material.button.MaterialButton
 import kotlin.random.Random
-
+import java.util.Locale
 class MainActivity : AppCompatActivity() {
 
     private lateinit var tvPermissionStatus: TextView
