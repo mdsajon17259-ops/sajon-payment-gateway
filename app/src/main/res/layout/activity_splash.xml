@@ -19,7 +19,8 @@
         android:background="@drawable/bg_splash_scrim"
         android:gravity="center_horizontal"
         android:orientation="vertical"
-        android:paddingHorizontal="24dp"
+        android:paddingStart="24dp"
+android:paddingEnd="24dp"
         android:paddingTop="40dp"
         android:paddingBottom="32dp">
 
